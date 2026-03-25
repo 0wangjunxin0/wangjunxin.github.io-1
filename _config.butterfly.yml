@@ -1,0 +1,128 @@
+# Hexo Configuration
+## Docs: https://butterfly.js.org/posts/21cfbf15/
+
+# Navbar
+nav:
+  首页: / || fas fa-home
+  文章: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  关于|| fas fa-heart:
+    - 关于我 || /about/ || fas fa-user
+  # 访客留言 || /messageboard/ || fas fa-comment-dots
+
+# Index Page
+index_site_info:
+  title: 王俊鑫的博客
+  subtitle: 记录学习与工作的日常
+  logo_image: 
+
+index_img: /img/default_top_img.jpg
+
+# Post Page
+post_meta:
+  date: true
+  updated: true
+  categories: true
+  tags: true
+
+post_copyright:
+  enable: true
+  decode: false
+  license: CC BY-NC-SA 4.0
+
+toc:
+  enable: true
+  list_number: true
+  max_depth: 3
+
+# Footer
+footer:
+  owner:
+    enable: true
+    since: 2026
+  custom_text:
+
+# Right side bottom
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  card_author:
+    enable: true
+    description: 记录学习与工作的日常
+    button:
+      enable: true
+      icon: fab fa-github
+      text: Follow Me
+      link: https://github.com/wangjunxin
+  card_announcement:
+    enable: true
+    content: 欢迎来到我的博客！
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+    show_type: true
+  card_categories:
+    enable: true
+    limit: 8
+    expand: more
+  card_tags:
+    enable: true
+    limit: 10
+    color: true
+    orderby: random
+    order: 1
+  card_archives:
+    enable: true
+    type: monthly
+    format: MMMM YYYY
+    order: -1
+    limit: 8
+    expand: more
+  card_webinfo:
+    enable: true
+    post_count: true
+    article_count: true
+    runtime: true
+    last_push_date: true
+
+# Local Search
+local_search:
+  enable: true
+  preload: false
+  CDN:
+  top_n_per_article: 1
+  unescape: false
+  src:
+
+# Dark Mode
+dark_mode:
+  enable: true
+  mode: auto
+  start: 19
+  end: 6
+
+# Comments (disabled for now)
+comments:
+  enable: false
+
+# Highlight theme
+highlight_theme: default
+highlight_copy: true
+highlight_lang: true
+highlight_shrink: false
+highlight_height_limit: false
+
+# PWA
+pwa:
+  enable: false
+
+# Github Corner
+github_corner:
+  enable: true
+  permalink: https://github.com/wangjunxin
+  title: Follow me on GitHub

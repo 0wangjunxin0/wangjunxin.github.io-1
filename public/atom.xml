@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>王俊鑫</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://wangjunxin.github.io/</id>
+  <link href="https://wangjunxin.github.io/" rel="alternate"/>
+  <link href="https://wangjunxin.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, 王俊鑫</rights>
+  <subtitle>记录学习与工作的日常</subtitle>
+  <title>王俊鑫的博客</title>
+  <updated>2026-03-25T08:55:51.124Z</updated>
+  <entry>
+    <author>
+      <name>王俊鑫</name>
+    </author>
+    <category term="博客搭建" scheme="https://wangjunxin.github.io/categories/%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/"/>
+    <category term="Hexo" scheme="https://wangjunxin.github.io/tags/Hexo/"/>
+    <category term="博客" scheme="https://wangjunxin.github.io/tags/%E5%8D%9A%E5%AE%A2/"/>
+    <category term="教程" scheme="https://wangjunxin.github.io/tags/%E6%95%99%E7%A8%8B/"/>
+    <content>
+      <![CDATA[<h1 id="🎉-欢迎来到我的博客！"><a href="#🎉-欢迎来到我的博客！" class="headerlink" title="🎉 欢迎来到我的博客！"></a>🎉 欢迎来到我的博客！</h1><p>这是用 <strong>Hexo</strong> 搭建的第一篇博客文章。Hexo 是一个快速、简洁且高效的博客框架。</p><h2 id="✨-博客特性"><a href="#✨-博客特性" class="headerlink" title="✨ 博客特性"></a>✨ 博客特性</h2><p>这个博客具备以下功能：</p><ul><li>📝 <strong>Markdown 写作</strong>: 使用 Markdown 轻松撰写文章</li><li>🏷️ <strong>标签与分类</strong>: 更好地组织和查找文章</li><li>🔍 <strong>搜索功能</strong>: 快速找到你想要的内容</li><li>🌙 <strong>暗黑模式</strong>: 保护眼睛，夜间阅读更舒适</li><li>📑 <strong>文章目录</strong>: 快速导航到文章的不同部分</li><li>🎨 <strong>卡片式设计</strong>: 现代简洁的视觉风格</li></ul><h2 id="🚀-如何使用"><a href="#🚀-如何使用" class="headerlink" title="🚀 如何使用"></a>🚀 如何使用</h2><h3 id="创建新文章"><a href="#创建新文章" class="headerlink" title="创建新文章"></a>创建新文章</h3><p>在博客目录下运行：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo new <span class="string">&quot;文章标题&quot;</span></span><br></pre></td></tr></table></figure><h3 id="启动本地预览"><a href="#启动本地预览" class="headerlink" title="启动本地预览"></a>启动本地预览</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">hexo clean</span><br><span class="line">hexo generate</span><br><span class="line">hexo server</span><br></pre></td></tr></table></figure><p>然后访问 <code>http://localhost:4000</code> 即可查看博客。</p><h3 id="部署到-GitHub-Pages"><a href="#部署到-GitHub-Pages" class="headerlink" title="部署到 GitHub Pages"></a>部署到 GitHub Pages</h3><p>配置好 GitHub 后，运行：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo deploy</span><br></pre></td></tr></table></figure><h2 id="📚-Hexo-命令速查"><a href="#📚-Hexo-命令速查" class="headerlink" title="📚 Hexo 命令速查"></a>📚 Hexo 命令速查</h2><table><thead><tr><th>命令</th><th>说明</th></tr></thead><tbody><tr><td><code>hexo new</code></td><td>创建新文章</td></tr><tr><td><code>hexo generate</code></td><td>生成静态文件</td></tr><tr><td><code>hexo server</code></td><td>启动本地服务器</td></tr><tr><td><code>hexo deploy</code></td><td>部署到远程服务器</td></tr><tr><td><code>hexo clean</code></td><td>清除缓存</td></tr></tbody></table><h2 id="💡-写作建议"><a href="#💡-写作建议" class="headerlink" title="💡 写作建议"></a>💡 写作建议</h2><ul><li>使用清晰的标题结构</li><li>合理使用标签和分类</li><li>添加图片增强可读性</li><li>定期更新博客内容</li></ul><hr><p>感谢你的访问！🙏</p>]]>
+    </content>
+    <id>https://wangjunxin.github.io/2026/03/25/%E6%AC%A2%E8%BF%8E%E4%BD%BF%E7%94%A8-Hexo-%E5%8D%9A%E5%AE%A2/</id>
+    <link href="https://wangjunxin.github.io/2026/03/25/%E6%AC%A2%E8%BF%8E%E4%BD%BF%E7%94%A8-Hexo-%E5%8D%9A%E5%AE%A2/"/>
+    <published>2026-03-25T08:55:38.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="🎉-欢迎来到我的博客！"><a href="#🎉-欢迎来到我的博客！" class="headerlink" title="🎉 欢迎来到我的博客！"></a>🎉 欢迎来到我的博客！</h1><p>这是用 <strong>Hexo</strong> 搭建的第]]>
+    </summary>
+    <title>欢迎使用 Hexo 博客</title>
+    <updated>2026-03-25T08:55:51.124Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>王俊鑫</name>
+    </author>
+    <content>
+      <![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p><h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p><h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p><h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p><h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>]]>
+    </content>
+    <id>https://wangjunxin.github.io/2026/03/25/hello-world/</id>
+    <link href="https://wangjunxin.github.io/2026/03/25/hello-world/"/>
+    <published>2026-03-25T08:49:44.767Z</published>
+    <summary>
+      <![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for]]>
+    </summary>
+    <title>Hello World</title>
+    <updated>2026-03-25T08:49:28.486Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>王俊鑫</name>
+    </author>
+    <category term="生活记录" scheme="https://wangjunxin.github.io/categories/%E7%94%9F%E6%B4%BB%E8%AE%B0%E5%BD%95/"/>
+    <category term="测试" scheme="https://wangjunxin.github.io/tags/%E6%B5%8B%E8%AF%95/"/>
+    <category term="日常" scheme="https://wangjunxin.github.io/tags/%E6%97%A5%E5%B8%B8/"/>
+    <content>
+      <![CDATA[<h1 id="这是我的第二篇文章"><a href="#这是我的第二篇文章" class="headerlink" title="这是我的第二篇文章"></a>这是我的第二篇文章</h1><p>测试一下博客的标签和分类功能。</p><h2 id="添加一些测试内容"><a href="#添加一些测试内容" class="headerlink" title="添加一些测试内容"></a>添加一些测试内容</h2><p>这里可以写任何你想要的内容。</p><ul><li>列表项 1</li><li>列表项 2</li><li>列表项 3</li></ul><h2 id="代码示例"><a href="#代码示例" class="headerlink" title="代码示例"></a>代码示例</h2><figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable language_">console</span>.<span class="title function_">log</span>(<span class="string">&quot;Hello, World!&quot;</span>);</span><br></pre></td></tr></table></figure><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">hello</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello, World!&quot;</span>)</span><br></pre></td></tr></table></figure><h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>这篇文章用于测试博客的基本功能。</p><hr><p>日期：2026年3月25日</p>]]>
+    </content>
+    <id>https://wangjunxin.github.io/2026/03/25/%E6%88%91%E7%9A%84%E7%AC%AC%E4%BA%8C%E7%AF%87%E6%96%87%E7%AB%A0/</id>
+    <link href="https://wangjunxin.github.io/2026/03/25/%E6%88%91%E7%9A%84%E7%AC%AC%E4%BA%8C%E7%AF%87%E6%96%87%E7%AB%A0/"/>
+    <published>2026-03-25T08:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="这是我的第二篇文章"><a href="#这是我的第二篇文章" class="headerlink" title="这是我的第二篇文章"></a>这是我的第二篇文章</h1><p>测试一下博客的标签和分类功能。</p>
+<h2 id="添加一些测试内容"><a h]]>
+    </summary>
+    <title>我的第二篇文章</title>
+    <updated>2026-03-25T08:55:57.562Z</updated>
+  </entry>
+</feed>
